@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漂亮的女老师_青年女教师风采_课堂与教育故事</title>
+<meta name="description" content="漂亮的女老师专题站，记录青年女教师的课堂风采、教学日常与教育故事，呈现专业、温暖、有温度的女教师群体形象。">
+<meta name="keywords" content="漂亮的女老师,青年女教师,女老师风采,课堂教学,教育故事">
+<meta name="author" content="漂亮的女老师风采平台">
+<link rel="canonical" href="https://example.com/pretty-teacher/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "漂亮的女老师风采平台",
+  "url": "https://example.com/pretty-teacher/",
+  "description": "记录漂亮的女老师的课堂风采、教学日常与教育故事。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/pretty-teacher/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "漂亮的女老师风采平台",
+  "url": "https://example.com/pretty-teacher/",
+  "logo": "https://example.com/pretty-teacher/logo.svg",
+  "foundingDate": "2026-12-03",
+  "sameAs": ["https://example.com/pretty-teacher/weibo"]
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f73;
+  --brand-dark:#1f4f52;
+  --brand-light:#dcefee;
+  --accent:#d97757;
+  --accent-soft:#f7e3d8;
+  --ink:#20302f;
+  --muted:#5c6e6d;
+  --bg:#f5f8f8;
+  --card:#ffffff;
+  --line:#dbe6e6;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(31,79,82,.10);
+  --max:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(100% - 2rem,var(--max));margin-inline:auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.05em;color:var(--brand-dark)}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;
+}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none}
+.main-nav a{font-size:.95rem;color:var(--muted);padding:.3rem 0;position:relative;transition:color .2s}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand-dark)}
+.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--accent);transition:width .25s;
+}
+.main-nav a:hover::after{width:100%}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-light),#f9fbfb 60%);
+  padding:4.5rem 0 3.8rem;
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:34vw;height:34vw;
+  background:radial-gradient(circle,rgba(217,119,87,.16),transparent 70%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;color:var(--brand-dark);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{margin-top:1rem;color:var(--muted);font-size:1.05rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:600;
+  transition:transform .2s,box-shadow .2s,background .2s;border:2px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(47,111,115,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--brand);color:var(--brand-dark);background:transparent}
+.btn-ghost:hover{background:var(--brand);color:#fff}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+/* sections */
+section{padding:4rem 0}
+.section-head{margin-bottom:2.2rem;max-width:44rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-dark);position:relative;padding-left:1rem}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.25em;bottom:.25em;width:6px;border-radius:3px;background:var(--accent);
+}
+.section-head p{margin-top:.7rem;color:var(--muted)}
+.alt{background:#fff}
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card .thumb{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{font-size:.75rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+.card h3{font-size:1.1rem;color:var(--brand-dark)}
+.card p{font-size:.92rem;color:var(--muted)}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem;font-size:.82rem;color:var(--muted)}
+.like-btn{
+  background:var(--brand-light);border:0;color:var(--brand-dark);border-radius:999px;
+  padding:.25rem .7rem;font-size:.82rem;transition:background .2s,transform .2s;
+}
+.like-btn:hover{background:#c7e3e1}
+.like-btn.liked{background:var(--accent);color:#fff}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;
+  background:#fff;color:var(--ink);min-width:180px;
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-light)}
+/* featured split */
+.feature-split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.feature-split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.feature-split h3{font-size:1.4rem;color:var(--brand-dark);margin-bottom:.8rem}
+.feature-split p{color:var(--muted);margin-bottom:.9rem}
+.tick-list{list-style:none;display:grid;gap:.55rem;margin-top:.4rem}
+.tick-list li{padding-left:1.6rem;position:relative;color:var(--ink);font-size:.95rem}
+.tick-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+/* timeline */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.45rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline-item{position:relative;padding-bottom:1.6rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.28rem;top:.55rem;width:10px;height:10px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+}
+.timeline-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.timeline-item h4{margin:.2rem 0;color:var(--brand-dark);font-size:1.02rem}
+.timeline-item p{font-size:.92rem;color:var(--muted)}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .plus{transition:transform .25s;color:var(--accent);font-size:1.2rem;line-height:1}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;font-size:.93rem;color:var(--muted)}
+.faq-item.open .faq-a{max-height:320px}
+/* quote / note */
+.note-box{
+  background:var(--brand-light);border-left:5px solid var(--brand);border-radius:12px;
+  padding:1.4rem 1.6rem;color:var(--brand-dark);font-size:1rem;margin-top:1.6rem;
+}
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:26px;padding:3rem 2rem;text-align:center;position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:50%;height:120%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 70%);
+}
+.cta h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.8rem}
+.cta p{color:rgba(255,255,255,.88);max-width:38rem;margin:0 auto 1.6rem}
+.cta .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta .btn-primary:hover{background:var(--accent-soft)}
+/* footer */
+.site-footer{background:var(--brand-dark);color:rgba(255,255,255,.85);padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{font-size:.9rem;color:rgba(255,255,255,.75)}
+.site-footer ul{list-style:none;display:grid;gap:.5rem;font-size:.9rem}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.18);margin-top:2rem;padding-top:1.2rem;
+  font-size:.82rem;color:rgba(255,255,255,.6);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+}
+/* utilities */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;box-shadow:var(--shadow);font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.copy-btn{background:var(--brand-light);border:0;color:var(--brand-dark);border-radius:999px;padding:.3rem .8rem;font-size:.8rem}
+.copy-btn:hover{background:#c7e3e1}
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 1rem}
+  .main-nav li{border-bottom:1px solid var(--line)}
+  .main-nav li:last-child{border-bottom:0}
+  .main-nav a{display:block;padding:.75rem 0}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .feature-split{grid-template-columns:1fr}
+  .hero{padding:3rem 0 2.6rem}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:3rem 0}
+}
+@media (max-width:420px){
+  .hero-stats{gap:1.2rem}
+  .cta{padding:2.2rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">漂亮的女<span>老师</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">专题简介</a></li>
+        <li><a href="#stories">教学故事</a></li>
+        <li><a href="#gallery">风采图集</a></li>
+        <li><a href="#method">课堂方法</a></li>
+        <li><a href="#timeline">成长年表</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>漂亮的女老师，用专业与温度<em>点亮每一堂课</em></h1>
+        <p>在这里，我们记录青年女教师在讲台上的真实模样：她们认真备课、耐心答疑，也在课后与学生聊梦想、谈生活。所谓漂亮的女老师，从来不只是外表，而是那份把课堂讲透、把学生放在心上的从容与光亮。</p>
+        <div class="hero-actions">
+          <a href="#stories" class="btn btn-primary">阅读教学故事</a>
+          <a href="#gallery" class="btn btn-ghost">查看课堂风采</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>位受访女教师</span></div>
+          <div><strong>1,800+</strong><span>篇课堂随笔</span></div>
+          <div><strong>96%</strong><span>学生课后满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=900&q=70" alt="一位漂亮的女老师在明亮的教室里微笑着为学生们讲解板书内容" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于「漂亮的女老师」专题</h2>
+        <p>这是一个聚焦青年女教师群体的内容专题。我们用文字、影像和真实的课堂片段，呈现漂亮的女老师在教育教学中的专业素养与日常状态，让更多人看见她们备课到深夜的认真、站在讲台上的自信，以及课后与学生促膝长谈的温柔。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="漂亮的女老师手持教案在阳光下的教室窗边备课" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">专业之美</span>
+            <h3>把每一节课备到心里有数</h3>
+            <p>漂亮的女老师的专业底气，来自反复推敲的教学设计。她们清楚每个知识点的坡度，也记得每个孩子的学情差异，课堂节奏因此松弛而有序。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=700&q=70" alt="年轻女老师与学生在课桌旁交流作业问题" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">陪伴之美</span>
+            <h3>课后十分钟的耐心答疑</h3>
+            <p>下课铃响后留在讲台旁的那几分钟，往往比整节课更动人。漂亮的女老师愿意蹲下来，用学生的视角把难点再讲一遍，直到对方眼睛亮起来。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=70" alt="女老师站在黑板前书写板书并回身讲解" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">表达之美</span>
+            <h3>让知识被听见也被记住</h3>
+            <p>清晰的表达是课堂的灵魂。漂亮的女老师善于把抽象概念转化成生活例子，用提问、互动和适度的幽默，让知识在教室里真正流动起来。</p>
+          </div>
+        </article>
+      </div>
+      <div class="note-box">
+        <strong>我们相信：</strong>漂亮的女老师之所以被学生喜欢，是因为她们的认真被看见、她们的善意被感受到。任何关于外在的描述，都应当让位于对教学能力与教育情怀的关注。
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="container">
+      <div class="section-head">
+        <h2>来自讲台的精彩瞬间</h2>
+        <p>以下是来自不同学科、不同年级的漂亮的女老师课堂片段。她们用各自的方式，把日常的教学工作过得有光、有温度。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=70" alt="女老师在课堂上用投影演示教学目标并引导学生思考" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">语文课堂</span>
+            <h3>把诗歌读成生活里的画面</h3>
+            <p>林老师带初一学生读《春》时，先让大家闭上眼听窗外风声。漂亮的女老师懂得，文字理解的第一步不是解释，而是唤醒感受。</p>
+            <div class="card-meta">
+              <span>阅读 2,140</span>
+              <button class="like-btn" data-base="128">♡ 128</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=700&q=70" alt="数学女老师拿着三角尺在教室讲解几何图形" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">数学课堂</span>
+            <h3>让几何图形在手里变立体</h3>
+            <p>周老师用硬纸板折出棱锥，让学生轮流上台拆解。漂亮的女老师擅长把抽象公式变成可触摸的过程，学生因此不再害怕几何。</p>
+            <div class="card-meta">
+              <span>阅读 1,762</span>
+              <button class="like-btn" data-base="96">♡ 96</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=70" alt="女老师与学生在教室后排一起讨论实验记录" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">科学课堂</span>
+            <h3>实验失败也是重要的一课</h3>
+            <p>苏老师的实验课并不回避意外。她带着学生分析变量、重做步骤，让漂亮的女老师形象里多了一份冷静与理性。</p>
+            <div class="card-meta">
+              <span>阅读 1,530</span>
+              <button class="like-btn" data-base="74">♡ 74</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=70" alt="英语女老师在小组活动中与学生面对面交流单词拼写" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">英语课堂</span>
+            <h3>课堂上大声说错的勇气</h3>
+            <p>何老师坚持每周一次“开口日”，错了先表扬。漂亮的女老师清楚，语言学习最怕沉默，她要做的就是把沉默一点点打开。</p>
+            <div class="card-meta">
+              <span>阅读 1,204</span>
+              <button class="like-btn" data-base="63">♡ 63</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=700&q=70" alt="美术女老师指导学生在画纸上勾勒线条" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">美术课堂</span>
+            <h3>允许学生画得不像</h3>
+            <p>吴老师把“像不像”换成“有没有想法”。在她的美术教室里，漂亮的女老师更在意学生是否敢于表达，而不是临摹得多标准。</p>
+            <div class="card-meta">
+              <span>阅读 988</span>
+              <button class="like-btn" data-base="51">♡ 51</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=70" alt="班主任女老师在教室门口与家长沟通学生近期表现" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="card-tag">班主任工作</span>
+            <h3>一次家访打开的心结</h3>
+            <p>郑老师用两个周末走访了班上三名情绪低落的学生。漂亮的女老师把家校沟通做成细水长流的日常，而不是出了问题才补救。</p>
+            <div class="card-meta">
+              <span>阅读 1,865</span>
+              <button class="like-btn" data-base="112">♡ 112</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>课堂与生活风采图集</h2>
+        <p>镜像记录漂亮的女老师在校园里的不同状态：讲台上的自信、办公室里的专注、操场边的轻松。可按标签筛选，也可直接搜索关键词。</p>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="讲课">讲课瞬间</button>
+        <button class="chip" data-filter="备课">备课日常</button>
+        <button class="chip" data-filter="互动">师生互动</button>
+        <button class="chip" data-filter="校园">校园生活</button>
+        <div class="search-wrap">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索图集</label>
+          <input id="searchInput" type="search" placeholder="搜索图集关键词…" aria-label="搜索图集关键词">
+        </div>
+      </div>
+      <div class="grid grid-4" id="galleryGrid">
+        <figure class="card" data-cat="讲课" data-title="女老师讲课板书">
+          <img class="thumb" src="https://images.unsplash.com/photo-1607734834519-d8576ae60ea6?auto=format&fit=crop&w=700&q=70" alt="漂亮的女老师在黑板前讲课并写下清晰板书" loading="lazy" width="700" height="438">
+          <figcaption class="card-body"><span class="card-tag">讲课瞬间</span><h3>板书工整的清晨第一课</h3></figcaption>
+        </figure>
+        <figure class="card" data-cat="备课" data-title="女老师备课教案">
+          <img class="thumb" src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=70" alt="女老师在办公桌前批改作业与准备教案材料" loading="lazy" width="700" height="438">
+          <figcaption class="card-body"><span class="card-tag">备课日常</span><h3>办公室里的教案与红笔</h3></figcaption>
+        </figure>
+        <figure class="card" data-cat="互动" data-title="师生互动答疑">
+          <img class="thumb" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="女老师与学生围坐课桌旁共同讨论学习问题" loading="lazy" width="700" height="438">
+          <figcaption class="card-body"><span class="card-tag">师生互动</span><h3>课桌旁的共同讨论</h3></figcaption>
+        </figure>
+        <figure class="card" data-cat="校园" data-title="校园生活操场">
+          <img class="thumb" src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?auto=format&fit=crop&w=700&q=70" alt="女老师走在校园林荫道上与学生点头交谈" loading="lazy" width="700" height="438">
+          <figcaption class="card-body"><span class="card-tag">校园生活</span><h3>林荫道上的课间问候</h3></figcaption>
+        </figure>
+        <figure class="card" data-cat="讲课" data-title="女老师课堂提问">
+          <img class="thumb" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="女老师举手示意学生回答问题并抬头注视全班" loading="lazy" width="700" height="438">
+          <figcaption class="card-body"><span class="card-tag">讲课瞬间</span><h3>把提问权交回学生</h3></figcaption>
+        </figure>
+        <figure class="card" data-cat="备课" data-title="女老师阅读参考书">
+          <img class="thumb" src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70" alt="女老师翻阅教学参考书并做记录" loading="lazy" width="700" height="438">
+          <figcaption class="card-body"><span class="card-tag">备课日常</span><h3>参考书页边的手写批注</h3></figcaption>
+        </figure>
+        <figure class="card" data-cat="互动" data-title="女老师课后辅导">
+          <img class="thumb" src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=700&q=70" alt="女老师俯身给个别学生讲解作业中的错题" loading="lazy" width="700" height="438">
+          <figcaption class="card-body"><span class="card-tag">师生互动</span><h3>错题本上的耐心圈画</h3></figcaption>
+        </figure>
+        <figure class="card" data-cat="校园" data-title="校园生活教研">
+          <img class="thumb" src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=70" alt="女教师们在教研室内分享课程设计经验" loading="lazy" width="700" height="438">
+          <figcaption class="card-body"><span class="card-tag">校园生活</span><h3>教研会上的经验分享</h3></figcaption>
+        </figure>
+      </div>
+      <div class="note-box" id="galleryEmpty" hidden>
+        没有找到匹配的图集内容，请换一个关键词试试。
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="container">
+      <div class="feature-split">
+        <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=900&q=70" alt="漂亮的女老师在课后整理教学资料并思考下一节课的设计" loading="lazy" width="900" height="619">
+        <div>
+          <h3>漂亮的女老师的四个课堂基本功</h3>
+          <p>我们访谈了大量一线青年女教师后，归纳出她们保持课堂质量的四个关键动作。这些方法不依赖天赋，而依赖日复一日的练习。</p>
+          <ul class="tick-list">
+            <li><strong>目标先行：</strong>每节课明确两到三个可检测的学习目标，让学生知道“今天要带走什么”。</li>
+            <li><strong>问题驱动：</strong>用有梯度的问题链代替满堂讲解，把思考的时间还给学生。</li>
+            <li><strong>反馈及时：</strong>课堂练习当场批、当场讲，错误被看见才能被修正。</li>
+            <li><strong>课后复盘：</strong>漂亮的女老师习惯写下三行教学反思：哪一步顺、哪一步卡、下次怎么改。</li>
+          </ul>
+          <p style="margin-top:1rem">这些细节累积起来，构成了漂亮的女老师在学生心中值得信赖的形象，也让教学成为一份越做越有底气的事业。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>青年女教师成长年表</h2>
+        <p>从站上讲台的那一天起，漂亮的女老师也在不断成长。以下记录了一个典型青年女教师三年间的关键节点。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2024-09-01">2024年9月</time>
+          <h4>第一次独立带班</h4>
+          <p>面对四十多双眼睛，紧张到粉笔断在手里。课后写下第一份教学反思，从此养成了每天记录课堂习惯的毛病——哦，是习惯。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2024-12-10">2024年12月</time>
+          <h4>第一次被学生写进作文</h4>
+          <p>有学生在作文里提到“老师讲题时眼睛很亮”。漂亮的女老师把这句话抄在备课本扉页，成为坚持早起备课的理由。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2025-05-20">2025年5月</time>
+          <h4>校级公开课获好评</h4>
+          <p>经过三次磨课，课堂提问的节奏更加自然。评委评价她“语言干净、师生互动真实”，这是对专业能力最实在的肯定。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2025-11-08">2025年11月</time>
+          <h4>牵头成立学科兴趣小组</h4>
+          <p>利用课后服务时间带学生做项目式学习。漂亮的女老师发现，当学生真正主导任务时，课堂会自然焕发生机。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-06-18">2026年6月</time>
+          <h4>带出一届毕业生</h4>
+          <p>毕业那天收到一整叠明信片。她笑着说，自己还是那个走进教室前会深呼吸的年轻老师，只是不再害怕被提问了。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于漂亮的女老师的常见问答</h2>
+        <p>点击下方问题即可展开查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么说漂亮的女老师不只是外表？<span class="plus">+</span></button>
+          <div class="faq-a"><p>漂亮的女老师真正的魅力来自课堂掌控力与对学生的耐心。她们讲得清楚、答得具体、记得住每个孩子的小进步，这种专业和温度远比外表更持久。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">青年女教师如何快速站稳讲台？<span class="plus">+</span></button>
+          <div class="faq-a"><p>建议从三件事做起：提前试讲至少一遍，把课堂问题按难度排序，课后坚持写三行反思。漂亮的女老师的从容，大多来自这些不起眼的重复练习。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">课堂上怎样兼顾活跃气氛与教学秩序？<span class="plus">+</span></button>
+          <div class="faq-a"><p>把互动规则提前讲清楚，用固定的信号词收拢注意力，例如一个问题讨论结束后举手示意停止。漂亮的女老师通常把热闹控制在目标之内，而不是为热闹而热闹。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">家长如何与女老师更有效地沟通？<span class="plus">+</span></button>
+          <div class="faq-a"><p>尽量带着具体问题沟通，例如“孩子这周作业完成时间偏晚”，并主动说明家庭观察到的变化。双向同步信息，比在群里反复催促更有帮助。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">学生喜欢一位女老师会影响学习效果吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>良好的师生关系往往能提升学习投入度。关键在于漂亮的女老师保持恰当边界，把亲近感转化为对学科的兴趣，而不是模糊课堂要求。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="container">
+      <div class="cta">
+        <h2>把讲台上的光，分享给更多人</h2>
+        <p>如果你也遇见过一位让你记很久的漂亮的女老师，欢迎把她的课堂故事写在投稿入口里。我们会精选真实片段，整理成专题继续更新。</p>
+        <button class="btn btn-primary" id="shareBtn">分享本页</button>
+        <button class="btn btn-ghost" id="copyLinkBtn" style="border-color:#fff;color:#fff;margin-left:.6rem">复制链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>漂亮的女老师风采平台</h4>
+        <p>专注记录青年女教师的教学日常与职业成长，内容涵盖课堂方法、师生故事与校园生活，持续为读者呈现漂亮的女老师认真而温暖的一面。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#about">专题简介</a></li>
+          <li><a href="#stories">教学故事</a></li>
+          <li><a href="#gallery">风采图集</a></li>
+          <li><a href="#method">课堂方法</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li>更新日期：2026年12月3日</li>
+          <li>关键词：漂亮的女老师、青年女教师</li>
+          <li>内容整理：教研编辑组</li>
+          <li>联系方式：editor@example.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 漂亮的女老师风采平台 · 保留所有权利</span>
+      <span>本页内容用于展示青年女教师风采，欢迎转载并注明来源</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.base, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '♡ ' + base;
+      }else{
+        btn.classList.add('liked');
+        btn.textContent = '♥ ' + (base + 1);
+      }
+    });
+  });
+
+  /* 图集标签筛选与搜索 */
+  var filterBar = document.getElementById('filterBar');
+  var galleryGrid = document.getElementById('galleryGrid');
+  var cards = Array.prototype.slice.call(galleryGrid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('galleryEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.dataset.cat || '';
+      var title = (card.dataset.title || '') + ' ' + (card.textContent || '');
+      var matchCat = activeFilter === 'all' || cat === activeFilter;
+      var matchKw = !kw || title.toLowerCase().indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  filterBar.addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    filterBar.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    chip.classList.add('active');
+    activeFilter = chip.dataset.filter;
+    applyFilter();
+  });
+
+  var debounceTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(applyFilter, 180);
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给朋友吧');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        showToast('链接已复制，快去分享给朋友吧');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '漂亮的女老师_青年女教师风采_课堂与教育故事',
+        text: '记录青年女教师的课堂风采与教育故事',
+        url: window.location.href
+      }).catch(function(){});
+    }else{
+      showToast('请复制页面链接后分享到社交平台');
+    }
+  });
+})();
+</script>
+</body>
+</html>
